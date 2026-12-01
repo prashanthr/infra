@@ -2,6 +2,9 @@ kubernetes/tools/kubify/output
 kubernetes/tools/magician/output
 kubernetes/tools/magician/output-bk
 kubernetes/tools/patchy/output
+kubernetes/tools/kubackup/output
+kubernetes/tools/kubackup/*.age
+kubernetes/tools/kubackup/*-values.yaml
 docker/tools/dockify/output
 nginx/tools/magician/output
 nginx/tools/magician/kubernetes
