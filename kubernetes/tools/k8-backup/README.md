@@ -1,4 +1,4 @@
-# Kubackup
+# K8-backup
 
 Export every resource in a Kubernetes cluster (all namespaces + cluster-scoped objects) to YAML, so you can re-create the cluster later.
 
@@ -18,7 +18,7 @@ Export every resource in a Kubernetes cluster (all namespaces + cluster-scoped o
 
 ## USAGE
 
-`cd ./kubernetes/tools/kubackup`
+`cd ./kubernetes/tools/k8-backup`
 
 1. Make sure the script is executable (first time only)
 

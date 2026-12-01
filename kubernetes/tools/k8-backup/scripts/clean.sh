@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# kubackup clean - strip cluster-specific fields from a backup so it can be
+# k8-backup clean - strip cluster-specific fields from a backup so it can be
 # applied to a NEW cluster. The original backup is left untouched; a cleaned
 # copy is written next to it.
 #
 # Requires yq v4 (https://github.com/mikefarah/yq) - `brew install yq`
 #
 # Example usage
-#   cd ./kubernetes/tools/kubackup
+#   cd ./kubernetes/tools/k8-backup
 #   ./scripts/clean.sh ./output/backup-20260101-120000
 #   # -> ./output/backup-20260101-120000-clean
 #

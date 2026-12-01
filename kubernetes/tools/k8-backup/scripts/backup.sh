@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# kubackup - export every resource in a Kubernetes cluster to YAML files
+# k8-backup - export every resource in a Kubernetes cluster to YAML files
 #
 # Example usage
-#   cd ./kubernetes/tools/kubackup
+#   cd ./kubernetes/tools/k8-backup
 #   KUBECONFIG=/path/to/kubeconfig.yaml ./scripts/backup.sh
 #
 # Optional env vars

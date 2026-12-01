@@ -1,4 +1,4 @@
-# Restoring a cluster from a kubackup backup
+# Restoring a cluster from a k8-backup export
 
 This guide re-creates a cluster on a **new, empty** Kubernetes cluster from a backup made with [`scripts/backup.sh`](./scripts/backup.sh).
 
@@ -27,7 +27,7 @@ This guide re-creates a cluster on a **new, empty** Kubernetes cluster from a ba
   age -d backup-YYYYMMDD-HHMMSS.tar.gz.age | tar xzf -
   ```
 
-The commands below run from `./kubernetes/tools/kubackup` and use these placeholders:
+The commands below run from `./kubernetes/tools/k8-backup` and use these placeholders:
 
 | Placeholder | Meaning |
 |---|---|
